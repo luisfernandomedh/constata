@@ -1,18 +1,18 @@
 {
-  "revisado": "2026-11-01T15:55:43.845Z",
+  "revisado": "2026-12-02T06:44:37.440Z",
   "metodo": "certificado TLS del servidor; historial de transparencia como respaldo",
   "resumen": {
     "total": 75,
-    "confirmados": 39,
-    "revisar": 22,
+    "confirmados": 38,
+    "revisar": 21,
     "dudosos": 0,
-    "sin_respuesta": 14
+    "sin_respuesta": 16
   },
   "dominios": {
     "aduana.gob.ec": {
       "institucion": "SENAE (Aduana)",
       "estado": "ERROR",
-      "detalle": "ENOTFOUND"
+      "detalle": "ENOTFOUND — pero tiene 14 certificados emitidos desde 2011-10-10: el dominio es real y activo. Reintenta cuando el sitio esté arriba."
     },
     "amazon.com": {
       "institucion": "Amazon",
@@ -41,7 +41,7 @@
       "institucion": "Apple",
       "estado": "CONFIRMADO",
       "detalle": "Apple Inc.",
-      "certificado_vence": "Dec 23 19:10:23 2026 GMT"
+      "certificado_vence": "Feb  9 20:22:52 2027 GMT"
     },
     "bancodelpacifico.com": {
       "institucion": "Banco del Pacífico",
@@ -71,7 +71,7 @@
       "institucion": "Banorte",
       "estado": "CONFIRMADO",
       "detalle": "Grupo Financiero Banorte, S.A.B de C.V.",
-      "certificado_vence": "Dec  4 23:59:59 2026 GMT"
+      "certificado_vence": "Jun  5 23:59:59 2027 GMT"
     },
     "bbva.com": {
       "institucion": "BBVA",
@@ -107,18 +107,18 @@
       "institucion": "Claro",
       "estado": "REVISAR",
       "detalle": "certificado sin nombre de organización (validación simple)",
-      "certificado_vence": "Dec 14 01:01:08 2026 GMT"
+      "certificado_vence": "Feb 22 16:24:45 2027 GMT"
     },
     "claro.com.ec": {
       "institucion": "Claro",
       "estado": "REVISAR",
       "detalle": "certificado sin nombre de organización (validación simple)",
-      "certificado_vence": "Dec 21 14:53:16 2026 GMT"
+      "certificado_vence": "Feb 22 15:08:07 2027 GMT"
     },
     "cne.gob.ec": {
       "institucion": "CNE",
       "estado": "ERROR",
-      "detalle": "ERR_SSL_TLSV1_UNRECOGNIZED_NAME"
+      "detalle": "ERR_SSL_TLSV1_UNRECOGNIZED_NAME — pero tiene 656 certificados emitidos desde 2011-03-29: el dominio es real y activo. Reintenta cuando el sitio esté arriba."
     },
     "cnt.com.ec": {
       "institucion": "CNT",
@@ -134,12 +134,12 @@
       "institucion": "Cooperativa JEP",
       "estado": "CONFIRMADO",
       "detalle": "COOP. DE AHORRO Y CRÉDITO JUVENTUD ECUATORIANA PROGRESISTA LTDA.",
-      "certificado_vence": "Nov 18 17:01:04 2026 GMT"
+      "certificado_vence": "May  6 21:41:29 2027 GMT"
     },
     "correosdelecuador.com.ec": {
       "institucion": "Correos del Ecuador",
       "estado": "ERROR",
-      "detalle": "ENOTFOUND"
+      "detalle": "EAI_AGAIN"
     },
     "deuna.app": {
       "institucion": "Banco Pichincha",
@@ -163,29 +163,29 @@
       "institucion": "Disney+",
       "estado": "REVISAR",
       "detalle": "certificado sin nombre de organización (validación simple)",
-      "certificado_vence": "Dec 14 23:18:25 2026 GMT"
+      "certificado_vence": "Feb  6 03:17:02 2027 GMT"
     },
     "dpe.gob.ec": {
       "institucion": "Defensoría del Pueblo",
       "estado": "ERROR",
-      "detalle": "sin respuesta"
+      "detalle": "sin respuesta — pero tiene 49 certificados emitidos desde 2012-10-26: el dominio es real y activo. Reintenta cuando el sitio esté arriba."
     },
     "educacion.gob.ec": {
       "institucion": "Ministerio de Educación",
       "estado": "ERROR",
-      "detalle": "sin respuesta"
+      "detalle": "sin respuesta — pero tiene 119 certificados emitidos desde 2014-05-06: el dominio es real y activo. Reintenta cuando el sitio esté arriba."
     },
     "facebook.com": {
       "institucion": "Facebook",
       "estado": "CONFIRMADO",
       "detalle": "Meta Platforms, Inc.",
-      "certificado_vence": "Nov  8 23:59:59 2026 GMT"
+      "certificado_vence": "Dec  9 23:59:59 2026 GMT"
     },
     "fb.com": {
       "institucion": "Facebook",
       "estado": "REVISAR",
       "detalle": "el certificado dice \"Meta Platforms, Inc.\"",
-      "certificado_vence": "Nov  8 23:59:59 2026 GMT"
+      "certificado_vence": "Dec  9 23:59:59 2026 GMT"
     },
     "fedex.com": {
       "institucion": "FedEx",
@@ -209,31 +209,31 @@
       "institucion": "Google",
       "estado": "REVISAR",
       "detalle": "certificado sin nombre de organización (validación simple)",
-      "certificado_vence": "Dec 30 19:09:05 2026 GMT"
+      "certificado_vence": "Jan 26 08:28:34 2027 GMT"
     },
     "google.com": {
       "institucion": "Google",
       "estado": "REVISAR",
       "detalle": "certificado sin nombre de organización (validación simple)",
-      "certificado_vence": "Dec 30 19:07:41 2026 GMT"
+      "certificado_vence": "Jan 26 08:26:49 2027 GMT"
     },
     "icloud.com": {
       "institucion": "Apple",
       "estado": "CONFIRMADO",
       "detalle": "Apple Inc.",
-      "certificado_vence": "Dec 22 20:30:01 2026 GMT"
+      "certificado_vence": "Feb  9 18:29:26 2027 GMT"
     },
     "iess.gob.ec": {
       "institucion": "IESS",
       "estado": "CONFIRMADO",
       "detalle": "Instituto Ecuatoriano de Seguridad Social IESS",
-      "certificado_vence": "Dec  4 23:59:59 2026 GMT"
+      "certificado_vence": "Jun  9 23:59:59 2027 GMT"
     },
     "instagram.com": {
       "institucion": "Instagram",
       "estado": "CONFIRMADO",
       "detalle": "Meta Platforms, Inc.",
-      "certificado_vence": "Nov  8 23:59:59 2026 GMT"
+      "certificado_vence": "Dec  9 23:59:59 2026 GMT"
     },
     "interbank.pe": {
       "institucion": "Interbank",
@@ -286,19 +286,18 @@
       "institucion": "Movistar",
       "estado": "REVISAR",
       "detalle": "certificado sin nombre de organización (validación simple)",
-      "certificado_vence": "Dec 18 08:08:55 2026 GMT"
+      "certificado_vence": "Feb 15 11:33:53 2027 GMT"
     },
     "movistar.com.ec": {
       "institucion": "Movistar",
-      "estado": "REVISAR",
-      "detalle": "certificado sin nombre de organización (validación simple)",
-      "certificado_vence": "Nov 18 21:09:22 2026 GMT"
+      "estado": "ERROR",
+      "detalle": "sin respuesta"
     },
     "movistar.es": {
       "institucion": "Movistar",
       "estado": "CONFIRMADO",
       "detalle": "TELEFONICA DE ESPAÑA SA",
-      "certificado_vence": "Nov 11 23:59:59 2026 GMT"
+      "certificado_vence": "May 21 23:59:59 2027 GMT"
     },
     "nequi.com.co": {
       "institucion": "Nequi",
@@ -316,7 +315,7 @@
       "institucion": "Microsoft",
       "estado": "CONFIRMADO",
       "detalle": "Microsoft Corporation",
-      "certificado_vence": "Jan 21 12:34:51 2027 GMT"
+      "certificado_vence": "Mar  8 12:03:06 2027 GMT"
     },
     "outlook.com": {
       "institucion": "Microsoft",
@@ -355,9 +354,8 @@
     },
     "produbanco.com.ec": {
       "institucion": "Produbanco",
-      "estado": "CONFIRMADO",
-      "detalle": "BANCO DE LA PRODUCCION S.A. PRODUBANCO",
-      "certificado_vence": "Feb  6 14:06:36 2027 GMT"
+      "estado": "ERROR",
+      "detalle": "ENOTFOUND"
     },
     "registrocivil.gob.ec": {
       "institucion": "Registro Civil",
@@ -369,7 +367,7 @@
       "institucion": "Santander",
       "estado": "REVISAR",
       "detalle": "certificado sin nombre de organización (validación simple)",
-      "certificado_vence": "Jan 26 21:34:24 2027 GMT"
+      "certificado_vence": "Feb 11 00:41:53 2027 GMT"
     },
     "santander.com.mx": {
       "institucion": "Santander",
@@ -397,12 +395,12 @@
     "sri.gob.ec": {
       "institucion": "SRI",
       "estado": "ERROR",
-      "detalle": "ENOTFOUND"
+      "detalle": "ENOTFOUND — pero tiene 291 certificados emitidos desde 2010-12-24: el dominio es real y activo. Reintenta cuando el sitio esté arriba."
     },
     "trabajo.gob.ec": {
       "institucion": "Ministerio del Trabajo",
       "estado": "ERROR",
-      "detalle": "ERR_TLS_CERT_ALTNAME_INVALID"
+      "detalle": "ERR_TLS_CERT_ALTNAME_INVALID — pero tiene 35 certificados emitidos desde 2014-12-10: el dominio es real y activo. Reintenta cuando el sitio esté arriba."
     },
     "uber.com": {
       "institucion": "Uber",
@@ -425,7 +423,7 @@
       "institucion": "WhatsApp",
       "estado": "CONFIRMADO",
       "detalle": "Meta Platforms, Inc.",
-      "certificado_vence": "Nov  8 23:59:59 2026 GMT"
+      "certificado_vence": "Dec  9 23:59:59 2026 GMT"
     },
     "westernunion.com": {
       "institucion": "Western Union",
@@ -437,13 +435,13 @@
       "institucion": "WhatsApp",
       "estado": "CONFIRMADO",
       "detalle": "Meta Platforms, Inc.",
-      "certificado_vence": "Nov  8 23:59:59 2026 GMT"
+      "certificado_vence": "Dec  9 23:59:59 2026 GMT"
     },
     "youtube.com": {
       "institucion": "Google",
       "estado": "REVISAR",
       "detalle": "certificado sin nombre de organización (validación simple)",
-      "certificado_vence": "Dec 30 19:07:41 2026 GMT"
+      "certificado_vence": "Jan 26 08:26:49 2027 GMT"
     }
   }
 }
